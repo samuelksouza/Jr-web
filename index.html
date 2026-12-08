@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light" />
     <meta
       name="description"
       content="JR Soluções: serviços em portões automáticos, câmeras de segurança, redes e automação residencial."
@@ -17,15 +18,44 @@
     />
     <meta name="twitter:card" content="summary" />
     <title>JR Soluções | Segurança, Redes e Automação</title>
-    <link rel="icon" href="IMAGES/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="IMAGES/logo-jr.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+    />
     <link rel="stylesheet" href="CSS/style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "JR Soluções",
+        "description": "Serviços em portões automáticos, câmeras de segurança, redes e automação residencial.",
+        "email": "jrsolut.bsb@gmail.com",
+        "telephone": "+55 61 8592-9477",
+        "areaServed": "DF e região",
+        "sameAs": ["https://www.instagram.com/jrsolut.bsb/"],
+        "makesOffer": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Portões automáticos" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Câmeras de segurança" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Redes" } },
+          {
+            "@type": "Offer",
+            "itemOffered": { "@type": "Service", "name": "Automação residencial" }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
+    <a class="skip-link" href="#inicio">Pular para o conteúdo</a>
+
     <header class="site-header">
       <div class="container header-inner">
         <a href="#inicio" class="brand" aria-label="Página inicial da JR Soluções">
-          <span class="brand-mark">JR</span>
-          <span class="brand-text">JR <strong>SOLUÇÕES</strong></span>
+          <span class="brand-mark" aria-hidden="true">JR</span>
+          <span class="brand-text">JR <strong>Soluções</strong></span>
         </a>
 
         <button
@@ -33,9 +63,10 @@
           type="button"
           aria-expanded="false"
           aria-controls="main-navigation"
+          aria-label="Abrir menu"
         >
           <span class="nav-toggle-icon" aria-hidden="true"></span>
-          Menu
+          <span class="nav-toggle-label">Menu</span>
         </button>
 
         <nav class="main-nav" id="main-navigation" aria-label="Navegação principal">
@@ -43,12 +74,13 @@
           <a href="#servicos">Serviços</a>
           <a href="#sobre">Sobre</a>
           <a href="#projetos">Projetos</a>
+          <a href="#empresas">Empresas</a>
           <a href="#faq">FAQ</a>
           <a href="#contato">Contato</a>
         </nav>
 
         <a
-          class="btn btn-primary"
+          class="btn btn-primary header-cta"
           href="https://wa.me/556185929477?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20da%20JR%20Solu%C3%A7%C3%B5es."
           target="_blank"
           rel="noopener noreferrer"
@@ -62,7 +94,6 @@
       <section class="hero">
         <div class="container hero-grid">
           <div class="hero-copy">
-            <span class="hero-tag">Segurança, rede e automação</span>
             <h1 class="hero-title">Proteção, conectividade e praticidade para seu espaço.</h1>
             <p class="hero-text">
               A JR SOLUÇÕES oferece soluções em portões automáticos, câmeras de segurança, redes e
@@ -79,195 +110,412 @@
               >
                 Solicitar orçamento
               </a>
-              <a class="btn btn-secondary" href="#servicos">Conhecer serviços</a>
+              <a class="link-arrow" href="#servicos">
+                Conhecer serviços
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 12h15M13 6l6 6-6 6" />
+                </svg>
+              </a>
             </div>
 
-            <ul class="hero-pills" aria-label="Principais serviços da empresa">
-              <li>Portões automáticos</li>
-              <li>Câmeras de segurança</li>
-              <li>Redes</li>
-              <li>Automação residencial</li>
+            <ul class="hero-meta">
+              <li>DF e região</li>
+              <li>Atendimento das 8h às 19h</li>
+              <li>Pessoas físicas e empresas</li>
             </ul>
           </div>
 
-          <div class="hero-visual" aria-label="Imagem relacionada a segurança e automação">
-            <img
-              src="IMAGES/instalacao-jr-optimized.jpg"
-              alt="Eletricista instalando câmera de segurança em ambiente residencial"
-              width="1000"
-              height="747"
-              fetchpriority="high"
-              decoding="async"
-            />
-            <div class="hero-badge">
-              <strong>Atendimento sob medida</strong>
-              <span>Soluções pensadas para sua necessidade.</span>
+          <figure class="hero-figure">
+            <div class="hero-media">
+              <img
+                src="IMAGES/equipe-jr-trabalho-altura.jpg"
+                alt="Dois técnicos em trabalho de altura, com cintos de segurança, durante uma instalação"
+                width="800"
+                height="1067"
+                fetchpriority="high"
+                decoding="async"
+              />
             </div>
-          </div>
+            <figcaption>
+              Equipe em trabalho de instalação, com equipamentos de proteção.
+            </figcaption>
+          </figure>
         </div>
       </section>
 
       <section class="services" id="servicos">
         <div class="container">
-          <div class="section-heading">
-            <span class="section-tag">Serviços</span>
+          <div class="section-head">
             <h2>As soluções certas para cada demanda.</h2>
           </div>
 
-          <div class="service-grid">
-            <article class="service-card">
+          <ul class="service-list">
+            <li class="service">
+              <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 7.5h18M3 16.5h18" />
+                <path d="M4.5 4.5v15M9 4.5v15M13.5 4.5v15M18 4.5v15" />
+              </svg>
               <h3>Portões automáticos</h3>
               <p>
                 Instalação e manutenção com foco em funcionalidade, segurança e praticidade para a rotina.
               </p>
-              <a href="#contato">Solicitar orçamento</a>
-            </article>
+              <a class="link-arrow" href="#contato">
+                Solicitar orçamento
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 12h15M13 6l6 6-6 6" />
+                </svg>
+              </a>
+            </li>
 
-            <article class="service-card">
+            <li class="service">
+              <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 13.5a8 8 0 0 1 16 0" />
+                <path d="M3 13.5h18" />
+                <path d="M8 13.5v2.2M16 13.5v2.2" />
+                <circle cx="12" cy="17.4" r="1.6" />
+              </svg>
               <h3>Câmeras de segurança</h3>
               <p>
                 Soluções de monitoramento para reforçar a proteção, o controle e a tranquilidade no dia a dia.
               </p>
-              <a href="#contato">Solicitar orçamento</a>
-            </article>
+              <a class="link-arrow" href="#contato">
+                Solicitar orçamento
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 12h15M13 6l6 6-6 6" />
+                </svg>
+              </a>
+            </li>
 
-            <article class="service-card">
+            <li class="service">
+              <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="5" r="2.2" />
+                <circle cx="5" cy="18" r="2.2" />
+                <circle cx="19" cy="18" r="2.2" />
+                <path d="M12 7.2v4.8M12 12l-5.4 3.8M12 12l5.4 3.8" />
+              </svg>
               <h3>Redes</h3>
               <p>
                 Instalação, organização e configuração para melhorar a estabilidade e o desempenho da conexão.
               </p>
-              <a href="#contato">Solicitar orçamento</a>
-            </article>
+              <a class="link-arrow" href="#contato">
+                Solicitar orçamento
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 12h15M13 6l6 6-6 6" />
+                </svg>
+              </a>
+            </li>
 
-            <article class="service-card">
+            <li class="service">
+              <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 10.8 12 4.5l8 6.3" />
+                <path d="M6.5 9.6V19h11V9.6" />
+                <path d="M9.6 13.6a3.6 3.6 0 0 1 4.8 0" />
+                <circle cx="12" cy="16.6" r="0.9" fill="currentColor" stroke="none" />
+              </svg>
               <h3>Automação residencial</h3>
               <p>
                 Integrações práticas para deixar o ambiente mais confortável, funcional e conectado.
               </p>
-              <a href="#contato">Solicitar orçamento</a>
-            </article>
-          </div>
+              <a class="link-arrow" href="#contato">
+                Solicitar orçamento
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 12h15M13 6l6 6-6 6" />
+                </svg>
+              </a>
+            </li>
+          </ul>
         </div>
       </section>
 
       <section class="benefits" id="sobre">
-        <div class="container">
-          <div class="section-heading">
-            <span class="section-tag">Por que escolher</span>
+        <div class="container benefits-grid">
+          <div class="benefits-intro">
             <h2>Execução técnica com organização e atenção aos detalhes.</h2>
           </div>
 
-          <div class="benefits-grid">
-            <article class="benefit-card">
-              <h3>Consultoria clara</h3>
-              <p>Diagnóstico e orientação para escolher a solução mais adequada ao seu ambiente.</p>
-            </article>
-
-            <article class="benefit-card">
-              <h3>Execução profissional</h3>
-              <p>Instalações pensadas para desempenho, organização e funcionamento seguro.</p>
-            </article>
-
-            <article class="benefit-card">
-              <h3>Segurança e confiança</h3>
-              <p>Trabalhamos com foco em proteção, estabilidade e bem-estar do cliente.</p>
-            </article>
-
-            <article class="benefit-card">
-              <h3>Atendimento próximo</h3>
-              <p>Relacionamento direto e suporte com comunicação objetiva em cada etapa.</p>
-            </article>
-          </div>
+          <dl class="benefit-list">
+            <div class="benefit">
+              <dt>Consultoria clara</dt>
+              <dd>Diagnóstico e orientação para escolher a solução mais adequada ao seu ambiente.</dd>
+            </div>
+            <div class="benefit">
+              <dt>Execução profissional</dt>
+              <dd>Instalações pensadas para desempenho, organização e funcionamento seguro.</dd>
+            </div>
+            <div class="benefit">
+              <dt>Segurança e confiança</dt>
+              <dd>Trabalhamos com foco em proteção, estabilidade e bem-estar do cliente.</dd>
+            </div>
+            <div class="benefit">
+              <dt>Atendimento próximo</dt>
+              <dd>Relacionamento direto e suporte com comunicação objetiva em cada etapa.</dd>
+            </div>
+          </dl>
         </div>
       </section>
 
       <section class="projects" id="projetos">
         <div class="container">
-          <div class="section-heading">
-            <span class="section-tag">Projetos</span>
+          <div class="section-head">
             <h2>Trabalhos com foco em solução e apresentação funcional.</h2>
           </div>
 
-          <div class="gallery-grid">
-            <article class="project-card">
-              <img
-                src="IMAGES/instalacao-jr-optimized.jpg"
-                alt="Técnico instalando uma câmera de segurança em uma residência"
-                width="1000"
-                height="747"
-                loading="lazy"
-                decoding="async"
-              />
-              <div class="project-body">
-                <h3>Instalação de câmeras</h3>
-                <p>Monitoramento instalado para ampliar a segurança do ambiente.</p>
+          <div class="gallery">
+            <figure class="project project-tall">
+              <div class="project-media">
+                <img
+                  src="IMAGES/manutencao-portao-predio-jr.jpg"
+                  alt="Técnico em trabalho de altura na manutenção de uma porta de enrolar de prédio"
+                  width="800"
+                  height="1067"
+                  loading="lazy"
+                  decoding="async"
+                />
               </div>
-            </article>
-
-            <article class="project-card">
-              <img
-                src="IMAGES/ambiente-jr-optimized.jpg"
-                alt="Câmera de segurança e equipamento de controle de acesso por biometria"
-                width="1000"
-                height="747"
-                loading="lazy"
-                decoding="async"
-              />
-              <div class="project-body">
-                <h3>Segurança e controle de acesso</h3>
-                <p>Recursos de monitoramento e acesso para mais controle no ambiente.</p>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <img
-                src="IMAGES/fotojrpredio-optimized.jpg"
-                alt="Técnico trabalhando em uma porta de enrolar de um prédio"
-                width="800"
-                height="1067"
-                loading="lazy"
-                decoding="async"
-              />
-              <div class="project-body">
+              <figcaption>
                 <h3>Instalação predial</h3>
                 <p>Serviços técnicos realizados em acessos e estruturas prediais.</p>
-              </div>
-            </article>
+              </figcaption>
+            </figure>
 
-            <article class="project-card">
-              <img
-                src="IMAGES/fotoluixjr-optimized.jpg"
-                alt="Equipe técnica trabalhando em altura com equipamentos de segurança"
-                width="800"
-                height="1067"
-                loading="lazy"
-                decoding="async"
-              />
-              <div class="project-body">
-                <h3>Equipe em campo</h3>
-                <p>Trabalho em altura realizado com equipamentos de proteção.</p>
+            <figure class="project project-tall">
+              <div class="project-media">
+                <img
+                  src="IMAGES/cabeamento-estruturado-rack-jr.jpg"
+                  alt="Quadro de distribuição com cabos roxos e amarelos conectados a patch panels"
+                  width="1000"
+                  height="1328"
+                  loading="lazy"
+                  decoding="async"
+                />
               </div>
-            </article>
+              <figcaption>
+                <h3>Cabeamento estruturado</h3>
+                <p>Pontos de rede conectados e organizados no quadro de distribuição.</p>
+              </figcaption>
+            </figure>
+
+            <a class="video-teaser" href="#video">
+              <svg class="video-teaser-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M8 5v14l11-7z" fill="currentColor" stroke="none" />
+              </svg>
+              <span class="video-teaser-label">Ver vídeo</span>
+              <span class="video-teaser-text">Instalação realizada pela equipe</span>
+            </a>
+
+            <figure class="project project-full">
+              <div class="project-media">
+                <img
+                  src="IMAGES/infraestrutura-rede-rack-jr.jpg"
+                  alt="Rack de rede aberto com switches Intelbras e cabos azuis organizados"
+                  width="1400"
+                  height="1050"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <figcaption>
+                <h3>Infraestrutura de rede</h3>
+                <p>Rack organizado com switches, patch panel e cabeamento identificado.</p>
+              </figcaption>
+            </figure>
           </div>
 
-          <div class="project-video">
+          <div class="project-video" id="video">
             <div class="project-video-copy">
-              <span class="section-tag">Vídeo</span>
               <h3>Conheça um pouco do nosso trabalho.</h3>
               <p>Veja mais de perto uma instalação realizada pela equipe da JR SOLUÇÕES.</p>
             </div>
-            <video controls preload="metadata" poster="IMAGES/fotojrpredio-optimized.jpg">
-              <source src="VIDEOS/videoprediojr.mp4" type="video/mp4" />
+            <video
+              controls
+              preload="metadata"
+              playsinline
+              poster="IMAGES/capa-video-manutencao-predio.jpg"
+              width="816"
+              height="464"
+            >
+              <source src="VIDEOS/video-manutencao-predio-jr.mp4" type="video/mp4" />
               Seu navegador não consegue reproduzir este vídeo.
             </video>
           </div>
         </div>
       </section>
 
+      <section class="companies" id="empresas">
+        <div class="container">
+          <div class="section-head companies-heading">
+            <h2>Empresas que trabalham conosco.</h2>
+          </div>
+
+          <div class="company-tabs" role="tablist" aria-label="Empresas atendidas">
+            <button
+              class="company-tab"
+              id="tab-localiza"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-localiza"
+              tabindex="0"
+            >
+              Localiza
+            </button>
+            <button
+              class="company-tab"
+              id="tab-ooh"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-ooh"
+              tabindex="-1"
+            >
+              OOH Brasil
+            </button>
+          </div>
+
+          <div
+            class="company-panel"
+            id="panel-localiza"
+            role="tabpanel"
+            aria-labelledby="tab-localiza"
+            tabindex="0"
+          >
+            <div class="company-gallery company-gallery-grid">
+              <figure class="company-photo company-photo-tall">
+                <img
+                  src="IMAGES/localiza/instalacao-localiza-01.jpeg"
+                  alt="Instalação realizada pela JR Soluções para a Localiza"
+                  width="1200"
+                  height="1600"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <figure class="company-photo company-photo-tall">
+                <img
+                  src="IMAGES/localiza/instalacao-localiza-02.jpeg"
+                  alt="Estrutura de segurança instalada em unidade da Localiza"
+                  width="1200"
+                  height="1600"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <figure class="company-photo company-photo-tall">
+                <img
+                  src="IMAGES/localiza/instalacao-localiza-03.jpg"
+                  alt="Projeto técnico da JR Soluções em unidade da Localiza"
+                  width="1200"
+                  height="1600"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <figure class="company-photo company-photo-tall">
+                <img
+                  src="IMAGES/localiza/instalacao-localiza-04.jpeg"
+                  alt="Equipamentos instalados pela equipe da JR Soluções"
+                  width="1200"
+                  height="1600"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <figure class="company-photo company-photo-tall">
+                <img
+                  src="IMAGES/localiza/instalacao-localiza-05.jpg"
+                  alt="Detalhe da execução técnica em unidade da Localiza"
+                  width="1200"
+                  height="1600"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <figure class="company-photo company-photo-tall">
+                <img
+                  src="IMAGES/localiza/instalacao-localiza-06.jpeg"
+                  alt="Equipe da JR Soluções concluindo uma instalação para a Localiza"
+                  width="1200"
+                  height="1600"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+            </div>
+          </div>
+
+          <div
+            class="company-panel"
+            id="panel-ooh"
+            role="tabpanel"
+            aria-labelledby="tab-ooh"
+            tabindex="0"
+            hidden
+          >
+            <div class="company-ooh-layout">
+              <div class="company-gallery company-ooh-gallery">
+                <figure class="company-photo">
+                  <img
+                    src="IMAGES/ooh-brasil/painel-led-ooh-brasil-01.jpeg"
+                    alt="Painel LED instalado pela JR Soluções para a OOH Brasil"
+                    width="1200"
+                    height="1600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </figure>
+                <figure class="company-photo">
+                  <img
+                    src="IMAGES/ooh-brasil/painel-led-ooh-brasil-02.jpeg"
+                    alt="Estrutura de outdoor atendida pela JR Soluções"
+                    width="1200"
+                    height="1600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </figure>
+                <figure class="company-photo">
+                  <img
+                    src="IMAGES/ooh-brasil/painel-led-ooh-brasil-03.jpeg"
+                    alt="Painéis e estruturas da OOH Brasil com serviço da JR Soluções"
+                    width="1200"
+                    height="1600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </figure>
+                <figure class="company-photo">
+                  <img
+                    src="IMAGES/ooh-brasil/painel-led-ooh-brasil-04.jpeg"
+                    alt="Serviço técnico realizado pela JR Soluções em painel da OOH Brasil"
+                    width="960"
+                    height="1280"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </figure>
+              </div>
+
+              <div class="company-video">
+                <video
+                  controls
+                  preload="metadata"
+                  playsinline
+                  poster="IMAGES/capa-video-manutencao-predio.jpg"
+                  width="816"
+                  height="464"
+                >
+                  <source src="VIDEOS/video-painel-led-ooh-brasil.mp4" type="video/mp4" />
+                  Seu navegador não consegue reproduzir este vídeo.
+                </video>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section class="faq" id="faq">
-        <div class="container faq-wrap">
+        <div class="container faq-grid">
           <div class="faq-intro">
-            <span class="section-tag">FAQ</span>
             <h2>Perguntas frequentes sobre nossos serviços.</h2>
           </div>
 
@@ -309,47 +557,47 @@
 
       <section class="contact" id="contato">
         <div class="container">
-          <div class="section-heading">
-            <span class="section-tag">Contato</span>
+          <div class="section-head">
             <h2>Fale com nossa equipe e solicite um orçamento.</h2>
           </div>
 
           <div class="contact-grid">
-            <aside class="contact-info" aria-label="Informações de contato">
+            <div class="contact-info">
               <div class="contact-item">
-                <div>
-                  <h3>WhatsApp</h3>
-                  <p>
-                    <a href="https://wa.me/556185929477" target="_blank" rel="noopener noreferrer">
-                      +55 (61) 8592-9477
-                    </a>
-                  </p>
-                </div>
+                <h3>WhatsApp</h3>
+                <p>
+                  <a href="https://wa.me/556185929477" target="_blank" rel="noopener noreferrer">
+                    +55 (61) 8592-9477
+                  </a>
+                </p>
               </div>
 
               <div class="contact-item">
-                <div>
-                  <h3>E-mail</h3>
-                  <p><a href="mailto:jrsolut.bsb@gmail.com">jrsolut.bsb@gmail.com</a></p>
-                </div>
+                <h3>E-mail</h3>
+                <p><a href="mailto:jrsolut.bsb@gmail.com">jrsolut.bsb@gmail.com</a></p>
               </div>
 
               <div class="contact-item">
-                <div>
-                  <h3>Atendimento</h3>
-                  <p>DF e região</p>
-                </div>
+                <h3>Atendimento</h3>
+                <p>DF e região</p>
               </div>
 
               <div class="contact-item">
-                <div>
-                  <h3>Horário</h3>
-                  <p>Das 8h às 19h</p>
-                </div>
+                <h3>Horário</h3>
+                <p>Das 8h às 19h</p>
               </div>
-            </aside>
 
-            <form class="contact-form">
+              <div class="contact-item">
+                <h3>Instagram</h3>
+                <p>
+                  <a href="https://www.instagram.com/jrsolut.bsb/" target="_blank" rel="noopener noreferrer">
+                    @jrsolut.bsb
+                  </a>
+                </p>
+              </div>
+            </div>
+
+            <form class="contact-form" novalidate>
               <div class="form-grid">
                 <div class="field">
                   <label for="nome">Nome</label>
@@ -360,7 +608,9 @@
                     placeholder="Seu nome"
                     autocomplete="name"
                     required
+                    aria-describedby="erro-nome"
                   />
+                  <p class="field-error" id="erro-nome" hidden></p>
                 </div>
 
                 <div class="field">
@@ -373,18 +623,22 @@
                     autocomplete="tel"
                     inputmode="tel"
                     required
+                    aria-describedby="erro-telefone"
                   />
+                  <p class="field-error" id="erro-telefone" hidden></p>
                 </div>
 
                 <div class="field full">
-                  <label for="email">E-mail</label>
+                  <label for="email">E-mail <span class="optional">(opcional)</span></label>
                   <input
                     id="email"
                     name="email"
                     type="email"
                     placeholder="seuemail@email.com"
                     autocomplete="email"
+                    aria-describedby="erro-email"
                   />
+                  <p class="field-error" id="erro-email" hidden></p>
                 </div>
 
                 <div class="field full">
@@ -394,28 +648,29 @@
                     name="mensagem"
                     placeholder="Descreva o serviço desejado"
                     required
+                    aria-describedby="erro-mensagem"
                   ></textarea>
+                  <p class="field-error" id="erro-mensagem" hidden></p>
                 </div>
               </div>
 
               <div class="form-actions">
                 <button type="submit" class="btn btn-primary">Enviar pelo WhatsApp</button>
+                <p class="form-status" role="status" aria-live="polite"></p>
               </div>
             </form>
           </div>
         </div>
       </section>
 
-      <section class="cta-section">
-        <div class="container">
-          <div class="cta-panel">
-            <div>
-              <h2>Pronto para construir uma solução sob medida?</h2>
-              <p>
-                Solicite um orçamento e fale com a JR SOLUÇÕES sobre segurança, redes, automação e gestão de
-                acesso para seu ambiente.
-              </p>
-            </div>
+      <section class="cta-band">
+        <div class="container cta-inner">
+          <h2>Pronto para construir uma solução sob medida?</h2>
+          <div class="cta-side">
+            <p>
+              Solicite um orçamento e fale com a JR SOLUÇÕES sobre segurança, redes, automação e gestão de
+              acesso para seu ambiente.
+            </p>
             <a
               class="btn btn-light"
               href="https://wa.me/556185929477?text=Ol%C3%A1%2C%20quero%20solicitar%20um%20or%C3%A7amento%20da%20JR%20Solu%C3%A7%C3%B5es."
@@ -432,7 +687,7 @@
     <footer class="site-footer">
       <div class="container">
         <div class="footer-grid">
-          <div>
+          <div class="footer-about">
             <div class="footer-brand">JR SOLUÇÕES</div>
             <p>
               Soluções em segurança, redes, eletrônica e automação residencial para pessoas físicas e
@@ -440,19 +695,21 @@
             </p>
           </div>
 
-          <div>
+          <nav aria-label="Menu do rodapé">
             <h3>Menu</h3>
             <ul>
               <li><a href="#inicio">Início</a></li>
               <li><a href="#servicos">Serviços</a></li>
               <li><a href="#sobre">Sobre</a></li>
               <li><a href="#projetos">Projetos</a></li>
+              <li><a href="#empresas">Empresas</a></li>
+              <li><a href="#faq">FAQ</a></li>
             </ul>
-          </div>
+          </nav>
 
           <div>
             <h3>Contato</h3>
-            <ul>
+            <ul class="footer-contact">
               <li>
                 WhatsApp:
                 <a href="https://wa.me/556185929477" target="_blank" rel="noopener noreferrer">
@@ -460,14 +717,14 @@
                 </a>
               </li>
               <li>E-mail: <a href="mailto:jrsolut.bsb@gmail.com">jrsolut.bsb@gmail.com</a></li>
-              <li>Região: DF e região</li>
-              <li>Horário: das 8h às 19h</li>
               <li>
                 Instagram:
                 <a href="https://www.instagram.com/jrsolut.bsb/" target="_blank" rel="noopener noreferrer">
                   @jrsolut.bsb
                 </a>
               </li>
+              <li>DF e região</li>
+              <li>Das 8h às 19h</li>
             </ul>
           </div>
         </div>
