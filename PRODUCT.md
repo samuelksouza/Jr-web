@@ -1,7 +1,7 @@
-# Product: JR Soluções Website
+# Product: JR Solut Website
 
 ## Project Overview
-JR Soluções is a company offering services in automatic gates, security cameras, networks, and home automation in the DF and surrounding region. The website serves as a digital presence to attract both individual customers (people físicas) and businesses (empresas) looking for security, connectivity, and automation solutions.
+JR Solut is a company offering services in automatic gates, security cameras, networks, and home automation in the DF and surrounding region. The website serves as a digital presence to attract both individual customers (people físicas) and businesses (empresas) looking for security, connectivity, and automation solutions.
 
 ## Target Audience
 - **People físicas**: Homeowners, residents looking to secure their homes with automated gates, security cameras, and home automation

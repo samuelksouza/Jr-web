@@ -561,7 +561,18 @@ section {
 
 .benefits-intro h2 {
   color: #fff;
-  max-width: 16ch;
+  max-width: 20ch;
+}
+
+.benefits-intro p {
+  max-width: 48ch;
+  margin-top: 20px;
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 1rem;
+}
+
+.benefits-intro p + p {
+  margin-top: 14px;
 }
 
 .benefit-list {

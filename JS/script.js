@@ -214,7 +214,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       const message = [
-        'Olá! Gostaria de solicitar um orçamento pela página da JR SOLUÇÕES.',
+        'Olá! Gostaria de solicitar um orçamento pela página da JR SOLUT.',
         `Nome: ${fields.nome?.value.trim() ?? ''}`,
         `Telefone: ${fields.telefone?.value.trim() ?? ''}`,
         ...(fields.email?.value.trim() ? [`E-mail: ${fields.email.value.trim()}`] : []),
